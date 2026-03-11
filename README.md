@@ -1,2 +1,85 @@
-# -Flutter-News-App
-A modern Flutter News Application that fetches real-time news using the NewsAPI and displays headlines from different sources and categories. The app provides a clean UI with category filtering, news channels, and detailed news views.
+📰 Flutter News App
+
+A modern Flutter News Application that fetches real-time news using NewsAPI and displays headlines from multiple news sources and categories with a clean and responsive UI.
+
+🚀 Features
+
+✨ Splash Screen with loading animation
+📰 Latest headlines from different news channels
+📂 Category based news filtering
+🖼 Cached images for faster loading
+📅 Formatted news publishing date
+📖 Detailed news screen
+⚡ Smooth and responsive UI
+
+📱 App Screens
+Splash Screen
+
+Displays application logo with loading animation.
+
+Home Screen
+
+Top headlines slider
+
+Select news channel
+
+Latest news list
+
+Categories Screen
+
+Users can browse news by categories:
+
+General
+
+Entertainment
+
+Health
+
+Sports
+
+Business
+
+Technology
+
+News Detail Screen
+
+Shows full news details including:
+
+Image
+
+Title
+
+Source
+
+Date
+
+Description
+
+🌐 API Used
+
+This application uses NewsAPI to fetch real-time news.
+
+Example endpoint:
+
+https://newsapi.org/v2/top-headlines?sources=bbc-news&apiKey=YOUR_API_KEY
+
+Official Website:
+https://newsapi.org
+
+🛠 Technologies Used
+
+Flutter
+
+Dart
+
+NewsAPI
+
+HTTP Package
+
+Cached Network Image
+
+Flutter Spinkit
+
+Google Fonts
+
+Intl (Date Formatting)
