@@ -83,3 +83,9 @@ Flutter Spinkit
 Google Fonts
 
 Intl (Date Formatting)
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![NewsAPI](https://img.shields.io/badge/NewsAPI-Real_Time_News-blue?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-success?style=for-the-badge)
+
